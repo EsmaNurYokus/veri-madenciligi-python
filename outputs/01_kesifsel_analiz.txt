@@ -1,0 +1,25 @@
+== Veri seti: Pima Indians Diabetes ==
+Satir x sutun: (768, 9)
+
+== Betimsel istatistikler (temizlenmis) ==
+         preg    plas    pres    skin    insu    mass    pedi     age   class
+count  768.00  768.00  768.00  768.00  768.00  768.00  768.00  768.00  768.00
+mean     3.85  121.66   72.39   29.11  140.67   32.46    0.47   33.24    0.35
+std      3.37   30.44   12.10    8.79   86.38    6.88    0.33   11.76    0.48
+min      0.00   44.00   24.00    7.00   14.00   18.20    0.08   21.00    0.00
+25%      1.00   99.75   64.00   25.00  121.50   27.50    0.24   24.00    0.00
+50%      3.00  117.00   72.00   29.00  125.00   32.30    0.37   29.00    0.00
+75%      6.00  140.25   80.00   32.00  127.25   36.60    0.63   41.00    1.00
+max     17.00  199.00  122.00   99.00  846.00   67.10    2.42   81.00    1.00
+
+== 0 olarak kodlanmis (eksik) deger sayilari ==
+plas      5
+pres     35
+skin    227
+insu    374
+mass     11
+
+== Sinif dagilimi (1 = diyabet) ==
+class
+0    500
+1    268

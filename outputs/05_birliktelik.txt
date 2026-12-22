@@ -1,0 +1,23 @@
+== Birliktelik kurallari (SENTETIK sepet verisi) ==
+Islem sayisi: 1861  Sik oge kumesi sayisi: 117
+min_support=0.08, min_confidence=0.6, lift>1.2, tek urunlu sonuc
+
+               onculler soncullar  support  confidence  lift
+            sut, yogurt   yumurta    0.122       0.942 3.092
+        yogurt, yumurta       sut    0.122       0.912 2.940
+        makarna, peynir     salca    0.097       0.738 2.430
+           cay, makarna     salca    0.109       0.730 2.405
+                  salca   makarna    0.224       0.738 2.385
+                makarna     salca    0.224       0.724 2.385
+        peynir, yumurta       sut    0.096       0.739 2.382
+   ekmek, peynir, salca   makarna    0.081       0.737 2.380
+         ekmek, makarna     salca    0.097       0.721 2.375
+        yumurta, zeytin       sut    0.095       0.736 2.375
+          peynir, salca   makarna    0.097       0.735 2.374
+                yumurta       sut    0.224       0.735 2.372
+                    sut   yumurta    0.224       0.723 2.372
+ ekmek, makarna, peynir     salca    0.081       0.719 2.368
+makarna, peynir, zeytin     salca    0.081       0.719 2.368
+
+Veriye gomulen gruplar: kahvalti (ekmek, peynir, zeytin, cay), cay-seker, makarna-salca, sut-yumurta-yogurt. Algoritma bu gruplari geri bulur; ek olarak, gruplar ayni sepette birlikte gectigi icin gruplar arasi (ornegin makarna, peynir -> salca) kurallar da gorulebilir, bunlar veri uretim surecinin yan etkisidir.
+support: kuralin gectigi sepet orani; confidence: onculler varken sonucun gorulme orani; lift: sonucun, bagimsiz olsaydi beklenenin kac kati sik gorulmesi.

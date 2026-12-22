@@ -1,0 +1,13 @@
+== Kumeleme (Iris, standartlastirilmis) ==
+Silhouette skorlari: k=2: 0.582, k=3: 0.460, k=4: 0.387, k=5: 0.346, k=6: 0.317, k=7: 0.320, k=8: 0.339, k=9: 0.342
+Silhouette'e gore en iyi k = 2 (Iris'te gercek tur sayisi 3; k=2 iki turun cakismasi nedeniyle one cikabilir)
+
+K-Means (k=3):       ARI=0.620 silhouette=0.460
+Hiyerarsik (ward):   ARI=0.615 silhouette=0.447
+
+Kume x gercek tur capraz tablosu (K-Means):
+tur   setosa  versicolor  virginica
+kume                               
+0          0          39         14
+1         50           0          0
+2          0          11         36

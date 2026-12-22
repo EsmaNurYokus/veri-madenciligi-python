@@ -1,0 +1,13 @@
+== Dogrusal regresyon (diabetes ilerleme skoru) ==
+
+Basit regresyon (bmi): R2=0.317 RMSE=61.45
+  katsayi=975.28  sabit=152.08
+
+Coklu regresyon ve regularizasyon (test seti + 5 katli capraz dogrulama):
+  Dogrusal (OLS)   R2=0.485 RMSE=53.37 CV-R2=0.482 (+/-0.049)
+  Ridge (L2)       R2=0.438 RMSE=55.73 CV-R2=0.410 (+/-0.045)
+  Lasso (L1)       R2=0.502 RMSE=52.48 CV-R2=0.480 (+/-0.048)
+  Lasso'nun sifirladigi ozellikler: age, s2, s4
+
+Gradyan azalma (SGDRegressor): R2=0.487
+Elle yazilan gradyan azalma: baslangic maliyet=14933.4, son maliyet=1464.8

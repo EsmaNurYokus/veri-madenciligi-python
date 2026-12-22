@@ -1,0 +1,35 @@
+== Diyabet siniflandirmasi (Pima) ==
+Egitim: 576  Test: 192  (tabakali bolme)
+
+                                   Dogruluk     F1  ROC-AUC  CV dogruluk
+Model                                                                   
+Lojistik Regresyon                    0.729  0.574    0.824        0.773
+Karar Agaci (gini, derinlik=4)        0.750  0.631    0.767        0.728
+Karar Agaci (entropi, derinlik=4)     0.708  0.525    0.766        0.725
+Rastgele Orman (ek karsilastirma)     0.745  0.602    0.809        0.762
+
+ROC-AUC'ye gore en iyi model: Lojistik Regresyon
+
+Siniflandirma raporu (Lojistik Regresyon):
+              precision    recall  f1-score   support
+
+    saglikli       0.77      0.84      0.80       125
+     diyabet       0.64      0.52      0.57        67
+
+    accuracy                           0.73       192
+   macro avg       0.70      0.68      0.69       192
+weighted avg       0.72      0.73      0.72       192
+
+Lojistik regresyon katsayilari (standartlastirilmis ozellikler):
+plas    1.161
+mass    0.724
+preg    0.440
+pedi    0.212
+age     0.126
+insu   -0.031
+pres   -0.057
+skin   -0.058
+
+-> 'plas' (glikoz) ve 'mass' (BMI) diyabet olasiligini en cok artiran degiskenlerdir.
+
+Karar agaci derinlik taramasi: test dogrulugu en yuksek derinlik = 7 (0.766)
