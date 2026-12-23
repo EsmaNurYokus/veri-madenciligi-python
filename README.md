@@ -43,6 +43,20 @@ Tüm metin sonuçları ve grafikler `outputs/` klasörüne yazılır (repoda haz
 
 **Birliktelik kuralları**: Algoritma, verinin içine gömülen sepet gruplarını (süt–yumurta–yoğurt, makarna–salça, kahvaltı ürünleri) geri bulur.
 
+## Grafiklerden örnekler
+
+**Diyabet sınıflandırması:** karışıklık matrisi ve ROC eğrileri
+
+![Karışıklık matrisi ve ROC eğrileri](outputs/03_karisiklik_roc.png)
+
+**Aşırı öğrenme:** ağaç derinleştikçe eğitim doğruluğu artar, test doğruluğu bir noktadan sonra düşer
+
+![Karar ağacı derinliği ve doğruluk](outputs/03_derinlik_asiri_ogrenme.png)
+
+**Kümeleme:** Iris türleri ve K-Means kümeleri
+
+![K-Means kümeleri](outputs/04_kmeans_pca.png)
+
 ## Sınırlamalar ve dürüst notlar
 
 - Kitaptaki **Boston konut veri seti** scikit-learn'den etik nedenlerle kaldırıldığı için regresyon bölümünde `diabetes` veri seti kullanıldı.

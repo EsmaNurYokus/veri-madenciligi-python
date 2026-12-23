@@ -55,11 +55,11 @@ def main():
     Z = p.transform(X)
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.5))
     axes[0].scatter(Z[:, 0], Z[:, 1], c=y, cmap="viridis", s=25)
-    axes[0].set_title("Gercek turler (PCA)")
+    axes[0].set_title("Gerçek türler (PCA)")
     axes[1].scatter(Z[:, 0], Z[:, 1], c=km3.labels_, cmap="viridis", s=25)
     c = p.transform(km3.cluster_centers_)
     axes[1].scatter(c[:, 0], c[:, 1], marker="X", s=200, c="red", label="merkez")
-    axes[1].set_title("K-Means kumeleri (k=3)")
+    axes[1].set_title("K-Means kümeleri (k=3)")
     axes[1].legend()
     for ax in axes:
         ax.set(xlabel=f"PC1 (%{p.explained_variance_ratio_[0]*100:.0f})",

@@ -76,11 +76,11 @@ def main():
     lines += ["", f"Karar agaci derinlik taramasi: test dogrulugu en yuksek derinlik = {best_depth} "
                   f"({max(test_acc):.3f})"]
     plt.figure(figsize=(6, 4))
-    plt.plot(depths, train_acc, marker="o", label="egitim")
+    plt.plot(depths, train_acc, marker="o", label="eğitim")
     plt.plot(depths, test_acc, marker="o", label="test")
-    plt.xlabel("max_depth")
-    plt.ylabel("dogruluk")
-    plt.title("Karar agaci: derinlik ve asiri ogrenme")
+    plt.xlabel("ağaç derinliği (max_depth)")
+    plt.ylabel("doğruluk")
+    plt.title("Karar ağacı: derinlik ve aşırı öğrenme")
     plt.legend()
     plt.tight_layout()
     plt.savefig(OUT / "03_derinlik_asiri_ogrenme.png", dpi=120)
@@ -98,12 +98,14 @@ def main():
     # --- Karisiklik matrisi ve ROC
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.5))
     ConfusionMatrixDisplay.from_estimator(fitted[best_name], X_te, y_te, ax=axes[0],
-                                          display_labels=["saglikli", "diyabet"], cmap="Blues")
-    axes[0].set_title(f"Karisiklik matrisi\n{best_name}")
+                                          display_labels=["sağlıklı", "diyabet"], cmap="Blues")
+    axes[0].set(title=f"Karışıklık matrisi\n{best_name}", xlabel="Tahmin", ylabel="Gerçek")
     for name, model in fitted.items():
         RocCurveDisplay.from_estimator(model, X_te, y_te, ax=axes[1], name=name)
     axes[1].plot([0, 1], [0, 1], "k--", alpha=0.4)
-    axes[1].set_title("ROC egrileri")
+    axes[1].set(title="ROC eğrileri", xlabel="Yanlış pozitif oranı", ylabel="Doğru pozitif oranı")
+    axes[1].legend([f"{ad.split(' (ek')[0].replace('Agaci', 'Ağacı')}: AUC = {table.loc[ad, 'ROC-AUC']:.2f}" for ad in fitted],
+                   fontsize=8, loc="lower right")
     plt.tight_layout()
     plt.savefig(OUT / "03_karisiklik_roc.png", dpi=120)
     plt.close()
